@@ -31,7 +31,6 @@ function VisaFeeTracker() {
             required
           />
         </div>
-
         <div>
           <label>Name: </label>
           <input
@@ -41,7 +40,6 @@ function VisaFeeTracker() {
             required
           />
         </div>
-
         <div>
           <label>Filing Date: </label>
           <input
@@ -51,7 +49,6 @@ function VisaFeeTracker() {
             required
           />
         </div>
-
         <div>
           <label>Country: </label>
           <select
@@ -63,7 +60,6 @@ function VisaFeeTracker() {
             ))}
           </select>
         </div>
-
         <button type="submit">Calculate Visa Fee</button>
       </form>
       {visaCost!==null&&(
