@@ -19,7 +19,7 @@ function VisaFeeTracker() {
   };
 
   return(
-    <div>
+    <div className="box">
       <h2>Visa Fee Tracker</h2>
       <form onSubmit={handleSubmit}>
         <div>
