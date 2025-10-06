@@ -5,8 +5,8 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #242424;
-  color: aliceblue;
+  background-color: #b6cef8;
+  color: rgb(0, 0, 0);
 }
 
 h1{
@@ -17,7 +17,8 @@ h1{
   width: 20vw;
   display: block;
   padding: 20px;
-  border: 1px solid white;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(0, 0, 0);
   border-radius: 20px;
   text-align: center;
 }

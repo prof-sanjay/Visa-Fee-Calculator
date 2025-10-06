@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-
 function VisaFeeTracker() {
   const baseCost = 3000;
 
